@@ -14,7 +14,7 @@
 
 ### 🛡️ Sobre mim
 
-Profissional de Tecnologia da Informação com sólida experiência em **monitoramento contínuo (NOC/SOC), resposta a incidentes, Threat Intelligence e segurança de infraestrutura**. 
+Profissional de Segurança da Informação com sólida experiência em **monitoramento contínuo (NOC/SOC), resposta a incidentes, Threat Intelligence e segurança de infraestrutura**. 
 
 - 🔍 **Defesa & Monitoramento:** Atuação na detecção, investigação, priorização e mitigação de incidentes em ambientes críticos (B2B e B2C), garantindo alta disponibilidade e cumprimento rigoroso de SLAs.
 - 🧠 **Threat Intelligence & SIEM:** Experiência prática com plataformas de inteligência de ameaças (**MISP**) e monitoramento de eventos/alertas de segurança (**Wazuh**, **Google SecOps**).
